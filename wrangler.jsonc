@@ -1,4 +1,3 @@
-echo ".DS_Store" >> .gitignore
 cat << 'EOF' > wrangler.jsonc
 {
   "name": "simulador-hpa-microservice",
